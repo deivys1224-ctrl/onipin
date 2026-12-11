@@ -1,0 +1,11 @@
+{
+  "name": "onipin",
+  "version": "0.2.15",
+  "description": "Discover, chat, book and buy from OniPin businesses by public pin.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "onipin": {
+      "httpUrl": "https://onnivers.store/mcp"
+    }
+  }
+}
